@@ -1,0 +1,30 @@
+name: TinyASR STT
+version: "1.0.0"
+slug: tinyasr_stt
+description: Local offline speech-to-text with TinyASR INT4 models (OpenAI-compatible API)
+url: https://github.com/ruslan/tinyasr-ha-addon/tree/main/tinyasr-stt
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+host_network: false
+ports:
+  18765/tcp: 18765
+ports_description:
+  18765/tcp: OpenAI-compatible STT API (POST /v1/audio/transcriptions)
+options:
+  languages:
+    - ru
+  beam: 4
+  threads: 0
+  paragraph: true
+  api_key: ""
+schema:
+  languages:
+    - str
+  beam: int(1,8)
+  threads: int(0,16)
+  paragraph: bool
+  api_key: password
