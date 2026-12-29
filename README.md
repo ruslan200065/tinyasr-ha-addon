@@ -21,7 +21,7 @@ capitalisation, word timestamps and automatic paragraph breaks.
 2. Click **⋮ → Repositories**, add this repository URL:
 
    ```
-   https://github.com/ruslan/tinyasr-ha-addon
+   https://github.com/ruslan200065/tinyasr-ha-addon
    ```
 
 3. Find **TinyASR STT**, click **Install** (first build compiles the Rust library, ~30 s–3 min
